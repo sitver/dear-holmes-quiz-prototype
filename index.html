@@ -75,13 +75,13 @@ body{margin:0}
 #dhq .err{color:#9b1c1c;font-size:15px;display:none;margin:-4px 0 8px}
 #dhq .fine{font-size:13px;color:var(--muted);margin-top:10px}
 /* results */
-#dhq .rhead{text-align:center;padding:22px 4px 14px}
+#dhq .rhead{text-align:center;padding:16px 4px 12px}
 #dhq .rhead h1{font:700 26px/1.25 "Libre Baskerville";margin:8px 0}
 #dhq .rhead h1 em{color:var(--brown);font-style:italic}
 #dhq .rhead p{font-size:18px;line-height:1.4;color:var(--muted);margin:0}
 #dhq .verdict{background:#fffaf0;border:1.5px solid var(--gold2);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(60,40,20,.12);position:relative}
 #dhq .verdict .ribbon{position:absolute;top:12px;left:12px;background:#8c1d18;color:#fbe9d9;font:600 12px "EB Garamond";letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:4px;z-index:2}
-#dhq .verdict img.main{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--paper2)}
+#dhq .verdict img.main{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--paper2)}
 #dhq .vbody{padding:16px 16px 18px}
 #dhq .vbody h2{font:700 23px/1.25 "Libre Baskerville";margin:4px 0 6px}
 #dhq .why{font-style:italic;font-size:18px;color:var(--brown);margin:0 0 10px;line-height:1.35}
@@ -146,6 +146,7 @@ body{margin:0}
 /* desktop */
 @media(max-width:420px){#dhq .pill{font-size:13.5px;padding:9px 2px}#dhq .pill span{padding:0 7px}}
 @media(min-width:900px){
+  #dhq .verdict img.main{aspect-ratio:4/3}
   #dhq .wrap{max-width:680px}
   #dhq .hero{margin:0;border-radius:0 0 14px 14px}
   #dhq .intro-split{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;max-width:1120px;margin:0 auto;padding:34px 28px 50px;align-items:center}
@@ -419,10 +420,10 @@ function renderResults(){
     '<img class="main" src="'+p.img+'" alt="'+esc(p.name)+'">'+
     '<div class="vbody"><div class="eyebrow">'+esc(p.kicker)+'</div><h2>'+esc(p.name)+'</h2>'+
     '<p class="why">'+esc(WHY[p.id])+'</p>'+
-    '<ul>'+p.bullets.map(function(b){return '<li>'+esc(b)+'</li>';}).join("")+'</ul>'+
     priceHtml(p)+'<p class="terms">'+esc(p.terms)+'</p>'+
     '<a class="btn" id="cta" href="'+cta.href+'">'+esc(cta.label)+' &rarr;</a>'+
     '<div class="cta-sub" id="ctasub">'+esc(cta.sub)+'</div>'+
+    '<ul style="margin-top:14px">'+p.bullets.map(function(b){return '<li>'+esc(b)+'</li>';}).join("")+'</ul>'+
     '<div style="text-align:center;margin-top:6px"><a class="link" href="'+p.url+'">See full details</a></div>'+
     '</div></div>'+
    '</div>'+
