@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Which Case Should Holmes Send? | Dear Holmes Detective Match</title>
+<meta name="description" content="Answer six quick questions and Dr. Watson will match you with the right Dear Holmes mystery bundle or Sleuthing Club membership.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+#dhq{--ink:#1b1210;--ink2:#2a1d19;--gold:#f4b223;--gold2:#edbc58;--cream:#fef3c7;--paper:#f8f1e3;--paper2:#efe4cc;--brown:#7a4a1c;--text:#2b211c;--muted:#6b5a4c;--line:#d9c9a8;
+  font-family:"EB Garamond",Garamond,Baskerville,serif;color:var(--text);background:var(--paper);min-height:100vh;-webkit-font-smoothing:antialiased}
+#dhq *{box-sizing:border-box}
+body{margin:0}
+#dhq .hd{background:var(--ink);text-align:center;padding:14px 16px 12px;position:relative}
+#dhq .hd img{height:30px;width:auto;display:inline-block}
+#dhq .zig{height:12px;background:linear-gradient(135deg,var(--ink) 25%,transparent 25%) -6px 0/12px 12px,linear-gradient(225deg,var(--ink) 25%,transparent 25%) -6px 0/12px 12px;}
+#dhq .wrap{max-width:560px;margin:0 auto;padding:0 16px 40px}
+#dhq .h-font{font-family:"Libre Baskerville",Bookman,"Bookman Old Style",serif}
+#dhq .eyebrow{font:600 12px/1.2 "EB Garamond",serif;letter-spacing:.18em;text-transform:uppercase;color:var(--brown)}
+#dhq .btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;border:0;border-radius:6px;background:var(--gold);color:var(--ink);font:700 18px/1.2 "Libre Baskerville",serif;cursor:pointer;text-decoration:none;box-shadow:0 3px 0 #b07c0e;transition:transform .08s}
+#dhq .btn:active{transform:translateY(2px);box-shadow:0 1px 0 #b07c0e}
+#dhq .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);box-shadow:none;min-height:48px;font-size:15px}
+#dhq .link{background:none;border:0;color:var(--muted);font:500 16px "EB Garamond",serif;text-decoration:underline;cursor:pointer;padding:12px}
+/* intro */
+#dhq .hero{background:var(--ink);color:var(--cream);text-align:center;padding:8px 18px 26px;margin:0 -16px}
+#dhq .hero-img{width:calc(100% + 36px);margin:0 -18px 0;aspect-ratio:16/9;object-fit:cover;display:block}
+#dhq .hero h1{font:700 27px/1.25 "Libre Baskerville",serif;margin:18px 0 10px;color:var(--cream)}
+#dhq .hero p{font-size:19px;line-height:1.4;margin:0 0 6px;color:#f3e6c4}
+#dhq .hero .eyebrow{color:var(--gold2)}
+#dhq .proofline{font-style:italic;font-size:15px;color:var(--gold2);margin-top:12px}
+#dhq .opener{padding:22px 0 6px}
+#dhq .opener h2{font:700 21px/1.3 "Libre Baskerville",serif;text-align:center;margin:0 0 14px}
+#dhq .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#dhq .opt{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;text-align:left;padding:12px 14px;border:1.5px solid var(--line);border-radius:8px;background:#fffaf0;color:var(--text);font:500 18px/1.25 "EB Garamond",serif;cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+#dhq .opt:hover{border-color:var(--brown)}
+#dhq .opt.sel{border-color:var(--brown);background:#fbecc4}
+#dhq .opt .seal{flex:0 0 22px;height:22px;border-radius:50%;border:1.5px solid var(--brown);position:relative}
+#dhq .opt.sel .seal{background:#8c1d18;border-color:#8c1d18}
+#dhq .opt.sel .seal:after{content:"";position:absolute;inset:6px;border-radius:50%;background:#e9b8a2}
+#dhq .grid2 .opt{justify-content:center;text-align:center;flex-direction:column;gap:4px;min-height:74px}
+#dhq .grid2 .opt .ico{font-size:22px;line-height:1}
+#dhq .mini-trust{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 14px;margin:18px 0 0;font-size:15px;color:var(--muted)}
+#dhq .mini-trust b{color:var(--brown)}
+/* quiz */
+#dhq.stage{background:var(--ink);min-height:100vh}
+#dhq.stage .wrap{padding-top:14px}
+#dhq .prog-l{color:var(--gold2);text-align:center;font:600 12px "EB Garamond";letter-spacing:.18em;text-transform:uppercase;margin:4px 0 8px}
+#dhq .prog{height:6px;background:#3d2c25;border-radius:4px;overflow:hidden;margin-bottom:16px}
+#dhq .prog i{display:block;height:100%;background:linear-gradient(90deg,var(--gold2),var(--gold));transition:width .35s}
+#dhq .card{background:var(--paper);border-radius:10px;padding:22px 16px 10px;box-shadow:0 10px 30px rgba(0,0,0,.35);position:relative}
+#dhq .card:before{content:"";position:absolute;inset:6px;border:1px solid var(--line);border-radius:6px;pointer-events:none}
+#dhq .q{font:700 21px/1.35 "Libre Baskerville",serif;margin:0 4px 16px}
+#dhq .opts{display:flex;flex-direction:column;gap:10px}
+#dhq .qnav{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+#dhq .note{color:#e8d9b5;text-align:center;font-style:italic;font-size:17px;line-height:1.4;padding:18px 10px 4px}
+#dhq .note small{display:block;font-style:normal;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2);margin-top:6px}
+#dhq .fade{animation:dhqIn .28s ease both}
+#dhq .out{animation:dhqOut .18s ease both}
+@keyframes dhqIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes dhqOut{to{opacity:0;transform:translateY(-6px)}}
+/* matching */
+#dhq .match{min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:var(--cream);padding:30px}
+#dhq .match .glass{font-size:54px;animation:dhqSweep 1.4s ease-in-out infinite}
+@keyframes dhqSweep{0%,100%{transform:translate(-14px,0) rotate(-10deg)}50%{transform:translate(14px,-6px) rotate(8deg)}}
+#dhq .match p{font:italic 21px/1.4 "EB Garamond";margin:16px 0 4px}
+#dhq .match .sub{color:var(--gold2);font-size:15px;letter-spacing:.12em;text-transform:uppercase}
+/* gate */
+#dhq .gate{padding:26px 0}
+#dhq .gate .card{text-align:center;padding:26px 18px 20px}
+#dhq .gate h2{font:700 24px/1.3 "Libre Baskerville";margin:8px 0 10px}
+#dhq .gate p{font-size:18px;line-height:1.4;margin:0 0 16px;color:var(--muted)}
+#dhq .inp{width:100%;min-height:54px;border:1.5px solid var(--line);border-radius:6px;padding:0 14px;font:18px "EB Garamond";background:#fff;margin-bottom:10px}
+#dhq .err{color:#9b1c1c;font-size:15px;display:none;margin:-4px 0 8px}
+#dhq .fine{font-size:13px;color:var(--muted);margin-top:10px}
+/* results */
+#dhq .rhead{text-align:center;padding:22px 4px 14px}
+#dhq .rhead h1{font:700 26px/1.25 "Libre Baskerville";margin:8px 0}
+#dhq .rhead h1 em{color:var(--brown);font-style:italic}
+#dhq .rhead p{font-size:18px;line-height:1.4;color:var(--muted);margin:0}
+#dhq .verdict{background:#fffaf0;border:1.5px solid var(--gold2);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(60,40,20,.12);position:relative}
+#dhq .verdict .ribbon{position:absolute;top:12px;left:12px;background:#8c1d18;color:#fbe9d9;font:600 12px "EB Garamond";letter-spacing:.14em;text-transform:uppercase;padding:6px 10px;border-radius:4px;z-index:2}
+#dhq .verdict img.main{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--paper2)}
+#dhq .vbody{padding:16px 16px 18px}
+#dhq .vbody h2{font:700 23px/1.25 "Libre Baskerville";margin:4px 0 6px}
+#dhq .why{font-style:italic;font-size:18px;color:var(--brown);margin:0 0 10px;line-height:1.35}
+#dhq .vbody ul{list-style:none;padding:0;margin:0 0 14px}
+#dhq .vbody li{padding:6px 0 6px 28px;position:relative;font-size:18px;line-height:1.3;border-bottom:1px dashed #eadcbf}
+#dhq .vbody li:before{content:"✓";position:absolute;left:4px;top:5px;color:#8c1d18;font-weight:700}
+#dhq .price{display:flex;align-items:baseline;gap:10px;margin:4px 0 4px}
+#dhq .price b{font:700 32px "Libre Baskerville"}
+#dhq .price s{color:var(--muted);font-size:18px}
+#dhq .price span{color:var(--muted);font-size:16px}
+#dhq .terms{font-size:15px;color:var(--muted);margin:0 0 12px}
+#dhq .plans{display:grid;gap:8px;margin:6px 0 12px}
+#dhq .plan{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border:1.5px solid var(--line);border-radius:8px;cursor:pointer;background:#fff;font-size:17px;min-height:54px}
+#dhq .plan.sel{border-color:var(--brown);background:#fbecc4}
+#dhq .plan small{display:block;color:var(--muted);font-size:14px}
+#dhq .plan .tag{font-size:11px;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:var(--gold2);padding:3px 6px;border-radius:3px;margin-left:6px;vertical-align:middle}
+#dhq .cta-sub{text-align:center;font-size:15px;color:var(--muted);margin-top:8px}
+#dhq .sec{margin:28px 0 0}
+#dhq .sec h3{font:700 19px "Libre Baskerville";text-align:center;margin:0 0 12px}
+#dhq .tile{display:flex;gap:12px;align-items:center;background:#fffaf0;border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:10px;text-decoration:none;color:inherit;cursor:pointer;width:100%;text-align:left;font:inherit}
+#dhq .tile img{width:76px;height:76px;object-fit:cover;border-radius:6px;flex:0 0 76px}
+#dhq .tile b{font:700 16px "Libre Baskerville";display:block}
+#dhq .tile span{font-size:16px;color:var(--muted)}
+#dhq .tile .go{margin-left:auto;color:var(--brown);font-size:15px;white-space:nowrap}
+/* trust block */
+#dhq .trust{text-align:center;margin:26px 0 0}
+#dhq .photos{display:flex;justify-content:center;gap:0;margin:0 0 18px;padding:8px 0}
+#dhq .photos img{width:31%;aspect-ratio:1/1;object-fit:cover;border:5px solid #fff;box-shadow:0 6px 14px rgba(0,0,0,.18);border-radius:2px;background:#fff}
+#dhq .photos img:nth-child(1){transform:rotate(-6deg) translateX(8px)}
+#dhq .photos img:nth-child(2){transform:rotate(2deg) translateY(-6px);z-index:1;position:relative}
+#dhq .photos img:nth-child(3){transform:rotate(7deg) translateX(-8px)}
+#dhq .pill{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;padding:10px 6px;background:#fffaf0;font-size:15px;color:var(--text);max-width:100%}
+#dhq .pill span{padding:0 10px;white-space:nowrap}
+#dhq .pill span+span{border-left:1px solid var(--line)}
+#dhq .pill b{color:var(--brown);font-family:"Libre Baskerville";font-weight:700}
+#dhq .million{font-style:italic;color:var(--muted);font-size:16px;margin:12px 0 0}
+#dhq .feat-h{font:600 12px "EB Garamond";letter-spacing:.22em;color:var(--muted);margin:18px 0 8px}
+#dhq .outlets{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 18px;color:#3a2e27;opacity:.85}
+#dhq .outlets span{font-size:17px;white-space:nowrap}
+#dhq .o-goop{font-family:"Libre Baskerville";font-weight:400;font-size:20px!important;letter-spacing:.02em}
+#dhq .o-ah{font-family:Arial,Helvetica,sans-serif;font-weight:800;font-style:italic;font-size:14px!important;text-transform:uppercase;letter-spacing:.02em}
+#dhq .o-nyt{font-family:"UnifrakturMaguntia","Old English Text MT","EB Garamond",serif;font-weight:600;font-size:18px!important}
+#dhq .o-bf{font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:16px!important;letter-spacing:-.02em}
+#dhq .o-tw{font-family:"Libre Baskerville";font-style:italic;font-size:17px!important}
+/* faq */
+#dhq details{border-bottom:1px solid var(--line);padding:12px 2px}
+#dhq summary{font:700 16px/1.35 "Libre Baskerville";cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:30px;align-items:center}
+#dhq summary::-webkit-details-marker{display:none}
+#dhq summary:after{content:"+";font-size:22px;color:var(--brown)}
+#dhq details[open] summary:after{content:"−"}
+#dhq details p{font-size:17px;line-height:1.45;margin:8px 0 2px;color:#3b302a}
+#dhq .again{display:flex;gap:10px;margin-top:22px}
+#dhq .again .btn{flex:1}
+#dhq .sticky{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--cream);display:flex;align-items:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:50;transform:translateY(110%);transition:transform .25s;box-shadow:0 -6px 18px rgba(0,0,0,.25)}
+#dhq .sticky.on{transform:none}
+#dhq .sticky .t{min-width:0;flex:1}
+#dhq .sticky .t b{display:block;font:700 15px "Libre Baskerville";white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#dhq .sticky .t span{font-size:14px;color:var(--gold2)}
+#dhq .sticky .btn{width:auto;min-height:48px;padding:0 18px;font-size:15px;flex:0 0 auto}
+#dhq .foot{text-align:center;font-size:13px;color:var(--muted);padding:24px 16px 90px}
+#dhq .foot a{color:var(--muted)}
+/* desktop */
+@media(max-width:420px){#dhq .pill{font-size:13.5px;padding:9px 2px}#dhq .pill span{padding:0 7px}}
+@media(min-width:900px){
+  #dhq .wrap{max-width:680px}
+  #dhq .hero{margin:0;border-radius:0 0 14px 14px}
+  #dhq .intro-split{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;max-width:1120px;margin:0 auto;padding:34px 28px 50px;align-items:center}
+  #dhq .intro-split .hero{border-radius:14px;overflow:hidden;padding-bottom:30px}
+  #dhq .intro-split .hero-img{width:calc(100% + 36px)}
+  #dhq .intro-split .opener{padding-top:0}
+  #dhq .res-split{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;max-width:1120px;margin:0 auto;padding:0 28px;align-items:start}
+  #dhq .res-split .wrap{max-width:none;padding:0}
+  #dhq .res-side{position:sticky;top:16px}
+  #dhq .sticky{display:none}
+  #dhq .hero h1{font-size:32px}
+}
+</style>
+</head>
+<body>
+<div id="dhq"><div id="dhq-root"></div></div>
+<script>
+(function(){
+"use strict";
+var LOGO="https://www.dearholmes.com/cdn/shop/files/dear-holmes-logo-gold-site-2025.png?v=1751055259&width=360";
+var CDN="https://cdn.shopify.com/s/files/1/0747/4466/0290/files/";
+var SHOP="https://www.dearholmes.com";
+var RATING_TEXT="4.4+ Rating";
+var MILLION="Over 1 Million Mysterious Letters Mailed";
+
+// Real products, prices and variant IDs pulled from dearholmes.com (products.json + homepage bundle picker), Dec 11 2026.
+// guarantee: per dearholmes.com/policies/refund-policy, the 30-day policy covers all products except group and single-mystery packages.
+var P={
+  starter:{id:"starter",name:"Sleuthing Starter Pack",kicker:"A Perfect Introduction",price:59,type:"bundle",
+    img:CDN+"student-mysteries-product-photo.jpg?v=1750700227&width=900",
+    url:SHOP+"/products/the-dear-holmes-starter-bundle",variant:"51303463256386",
+    bullets:["2 Sherlockian mysteries","8+ weeks of letters","Three clue letters and one solution letter from Sherlock Holmes per mystery","Free First-Class postage","Pick when you start"],
+    terms:"One-time purchase. Does not auto-renew.",guarantee:true,
+    short:"2 mysteries, 8+ weeks of letters"},
+  four:{id:"four",name:"Four-Mystery Gift Bundle",kicker:"Fan Favorite",price:99,type:"bundle",
+    img:CDN+"christmas_mystery_game_gift.png?v=1777307795&width=900",
+    url:SHOP+"/products/4-mystery-gift-bundle",variant:"51303531905346",
+    bullets:["4 Sherlockian mysteries","16+ weeks of letters","A welcome letter from Sherlock Holmes","Free First-Class postage","Pick when you start"],
+    terms:"One-time purchase. Does not auto-renew.",guarantee:true,
+    short:"4 mysteries, 16+ weeks of letters"},
+  deluxe:{id:"deluxe",name:"Deluxe Detective's Bundle",kicker:"For the Devoted Detective",price:249,type:"bundle",
+    img:CDN+"FileJan19_110227AM_d449fd48-486e-4b75-aaf9-879bcdb31ad0.png?v=1747756431&width=900",
+    url:SHOP+"/products/twelve-mystery-gift",variant:"47430290637122",
+    bullets:["12 Sherlockian mysteries","48+ weeks of letters","A welcome letter from Sherlock Holmes","Free First-Class postage","Pick when you start"],
+    terms:"One-time purchase. Does not auto-renew.",guarantee:true,
+    short:"12 mysteries, 48+ weeks of letters"},
+  club:{id:"club",name:"The Sleuthing Club",kicker:"Membership",price:17.99,type:"sub",
+    img:CDN+"FileJan19_110227AM_8f66391f-7f24-4e84-9ce8-fc4488973784.png?v=1701198732&width=900",
+    url:SHOP+"/pages/subscribe",
+    bullets:["A new Sherlockian mystery every month","Clue letters mailed about once a week","Our newest mysteries first","Compete for the title of Featured Detective","Free shipping"],
+    terms:"Recurring subscription. Pause or cancel anytime.",guarantee:true,
+    plans:[
+      {k:"annual",label:"Full-Year Membership",per:"$17.99 per mystery",sub:"$215.88 billed upfront, renews annually",url:SHOP+"/products/annual-membership",tag:""},
+      {k:"six",label:"Six-Month Membership",per:"$19.95 per mystery",sub:"$119.70 for six months of mysteries",url:SHOP+"/products/six-month-membership",tag:"Fan Favorite"},
+      {k:"monthly",label:"Monthly Membership",per:"$24.99 per mystery",sub:"Our most flexible plan",url:SHOP+"/products/monthly-mystery-membership",tag:""}
+    ],
+    short:"From $17.99 per mystery"}
+};
+function cartUrl(p){return p.variant?SHOP+"/cart/"+p.variant+":1":p.url;}
+
+var WHO=[
+  {v:"myself",label:"Myself",ico:"🔍"},
+  {v:"partner",label:"My partner",ico:"💌"},
+  {v:"parent",label:"My mom or dad",ico:"🫖"},
+  {v:"friend",label:"A friend",ico:"🎩"},
+  {v:"family",label:"A family member",ico:"🕯️"},
+  {v:"tough",label:"Someone hard to shop for",ico:"🎁"}
+];
+function they(g){return g==="myself"?"you":"them";}
+function Q(g,self,other){return g==="myself"?self:other;}
+
+// Q1 is non-scoring (motivation, personalizes the result header), like the original quiz.
+// Q2 to Q6 add points to products: starter, four, deluxe, club.
+var QS=[
+  {id:"motive",q:function(g){return Q(g,"What are you hoping Holmes brings you?","What do you hope this gift brings them?");},
+   opts:[
+    {t:"A thrill every time the mailbox opens",m:"thrill"},
+    {t:"A puzzle worth sinking my teeth into",tg:"A puzzle worth sinking their teeth into",m:"puzzle"},
+    {t:"Something to look forward to each week",m:"lookforward"},
+    {t:"A case we can solve together",m:"together"},
+    {t:"All of the above",m:"all",last:true}]},
+  {id:"sleuth",q:function(g){return Q(g,"How seasoned a sleuth are you?","How seasoned a sleuth are they?");},
+   opts:[
+    {t:"New to mysteries, but curious",s:{starter:2,four:1}},
+    {t:"Devours Christie and Conan Doyle",s:{four:2,deluxe:1}},
+    {t:"A lifelong Sherlockian",s:{deluxe:2,club:1}},
+    {t:"Lives for puzzles and escape rooms",s:{four:1,deluxe:1,club:1}}]},
+  {id:"length",q:function(g){return Q(g,"How long should your investigation last?","How long should their investigation last?");},
+   opts:[
+    {t:"A short case, a couple of months",s:{starter:3}},
+    {t:"A season of cases, about four months",s:{four:3}},
+    {t:"A full year of mysteries",s:{deluxe:3,club:1}},
+    {t:"No end date. Keep the letters coming",s:{club:3,deluxe:1}}]},
+  {id:"occasion",q:function(g){return Q(g,"What's the occasion?","What's the occasion?");},
+   opts:[
+    {t:"A birthday",s:{four:1,starter:1}},
+    {t:"A holiday gift",s:{four:2,deluxe:1}},
+    {t:"A milestone or a big thank you",s:{deluxe:2}},
+    {t:"Just because",s:{starter:1,club:1}},
+    {t:"A treat for myself",s:{club:2,four:1},selfOnly:true}]},
+  {id:"feel",q:function(g){return Q(g,"How should each letter make you feel?","How should each letter make them feel?");},
+   opts:[
+    {t:"Clever, like the smartest person in the room",s:{four:1,deluxe:1}},
+    {t:"Cozy, like a fireside evening at Baker Street",s:{starter:1,four:1}},
+    {t:"On edge, hunting for the lie in every alibi",s:{deluxe:1,club:1}},
+    {t:"Connected, trading theories with someone close",s:{four:1,club:1}}]},
+  {id:"type",q:function(g){return Q(g,"Last one. Which detective sounds most like you?","Last one. Which detective sounds most like them?");},
+   opts:[
+    {t:"The armchair detective with a cup of tea",s:{starter:1,four:1}},
+    {t:"The note-taker who suspects everyone",s:{deluxe:1,four:1}},
+    {t:"The competitor who must crack it first",s:{club:2}},
+    {t:"The loyal Watson who loves a good story",s:{four:2}}]}
+];
+
+// Dr. Watson's notes shown under each question (brand copy only; no invented reviews or numbers).
+var NOTES=[
+  "Holmes has been called away on urgent business. He is relying on you.",
+  "Each mystery arrives as three clue letters, followed by a solution letter from Sherlock Holmes.",
+  "Clue letters arrive about once a week, on fine stationery, with real stamps.",
+  "Gift bundles are one-time purchases. They never auto-renew.",
+  "Identify lies and shaky alibis. Eliminate suspects. Present your theory.",
+  "Almost there. Dr. Watson is reviewing your file."
+];
+
+var MOTIVE={thrill:"a thrill in the mailbox",puzzle:"a puzzle worth sinking into",lookforward:"something to look forward to each week",together:"a case to solve together",all:"all of it: the thrill, the puzzle, and the weekly anticipation"};
+var WHY={
+  starter:"A gentle first case. Long enough to get hooked, short enough to be the perfect introduction.",
+  four:"A season of mysteries. Our fan favorite, and a gift that keeps arriving long after the wrapping is gone.",
+  deluxe:"A full year at Baker Street. For the most devoted practitioners of detection.",
+  club:"An ongoing commission from Holmes, with our newest mysteries first and a shot at Featured Detective."
+};
+
+var S={screen:"intro",who:null,qi:0,ans:[],motive:null,result:null,plan:"annual"};
+var root=document.getElementById("dhq-root");
+function h(s){return s;}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function track(ev,data){try{if(window.fbq)fbq("trackCustom",ev,data||{});if(window.posthog)posthog.capture(ev,data||{});}catch(e){} }
+
+function header(){return '<div class="hd"><img src="'+LOGO+'" alt="Dear Holmes" width="160" height="30"></div>';}
+function render(){
+  window.scrollTo({top:0,behavior:"instant"in window?"instant":"auto"});
+  if(S.screen==="intro")return renderIntro();
+  if(S.screen==="quiz")return renderQuiz();
+  if(S.screen==="matching")return renderMatching();
+  if(S.screen==="gate")return renderGate();
+  if(S.screen==="results")return renderResults();
+}
+
+function renderIntro(){
+  removeSticky();
+  document.getElementById("dhq").className="";
+  root.innerHTML=header()+
+  '<div class="intro-split"><div class="wrap" style="padding-bottom:0"><div class="hero">'+
+   '<img class="hero-img" src="'+CDN+'student-mysteries-product-photo.jpg?v=1750700227&width=1100" alt="Dear Holmes clue letters on a desk">'+
+   '<div class="eyebrow" style="margin-top:16px">The Detective Match Quiz</div>'+
+   '<h1>Which case should Holmes send?</h1>'+
+   '<p>Answer six quick questions and Dr. Watson will match you with the right Sherlockian mystery by mail.</p>'+
+   '<div class="proofline">★★★★★ '+RATING_TEXT+' · '+MILLION+'</div>'+
+  '</div></div>'+
+  '<div class="wrap"><div class="opener fade"><h2>Who is the detective?</h2><div class="grid2">'+
+   WHO.map(function(w){return '<button class="opt" data-who="'+w.v+'"><span class="ico" aria-hidden="true">'+w.ico+'</span>'+esc(w.label)+'</button>';}).join("")+
+  '</div><div class="mini-trust"><span><b>Free</b> First-Class postage</span><span><b>6</b> questions</span><span>About <b>1</b> minute</span></div></div></div></div>'+
+  foot();
+  root.querySelectorAll("[data-who]").forEach(function(b){b.onclick=function(){
+    b.classList.add("sel");S.who=b.getAttribute("data-who");S.qi=0;S.ans=[];S.motive=null;track("DHQuizStarted",{who:S.who});
+    setTimeout(function(){S.screen="quiz";render();},160);};});
+}
+
+function optsFor(qi){
+  var q=QS[qi];return q.opts.filter(function(o){return !(o.selfOnly&&S.who!=="myself");});
+}
+function renderQuiz(){
+  removeSticky();
+  document.getElementById("dhq").className="stage";
+  var q=QS[S.qi],total=QS.length,pct=Math.round((S.qi)/total*100);
+  var opts=optsFor(S.qi);
+  root.innerHTML=header()+'<div class="wrap">'+
+   '<div class="prog-l">Question '+(S.qi+1)+' of '+total+'</div><div class="prog" role="progressbar" aria-valuenow="'+pct+'" aria-valuemin="0" aria-valuemax="100"><i style="width:'+Math.max(pct,4)+'%"></i></div>'+
+   '<div class="card fade" id="qcard"><div class="q h-font">'+esc(q.q(S.who))+'</div><div class="opts">'+
+   opts.map(function(o,i){var t=(S.who!=="myself"&&o.tg)?o.tg:o.t;return '<button class="opt" data-i="'+i+'"><span class="seal" aria-hidden="true"></span><span>'+esc(t)+'</span></button>';}).join("")+
+   '</div><div class="qnav"><button class="link" id="back">&larr; Back</button><span></span></div></div>'+
+   '<div class="note fade">"'+esc(NOTES[S.qi])+'"<small>Dr. John H. Watson</small></div>'+
+  '</div>';
+  var busy=false;
+  root.querySelectorAll(".opts .opt").forEach(function(b){b.onclick=function(){
+    if(busy)return;busy=true;b.classList.add("sel");
+    var o=opts[+b.getAttribute("data-i")];
+    S.ans[S.qi]=o; if(o.m)S.motive=o.m;
+    track("DHQuizAnswered",{q:S.qi+1,id:q.id,answer:o.t,who:S.who});
+    setTimeout(function(){document.getElementById("qcard").classList.add("out");},140);
+    setTimeout(function(){
+      if(S.qi<total-1){S.qi++;render();}else{S.result=score();S.screen="matching";render();}
+    },320);
+  };});
+  document.getElementById("back").onclick=function(){if(S.qi===0){S.screen="intro";}else{S.qi--;}render();};
+}
+
+function score(){
+  var sc={starter:0,four:0,deluxe:0,club:0};
+  S.ans.forEach(function(o){if(o&&o.s)for(var k in o.s)sc[k]+=o.s[k];});
+  // Gifts lean toward one-time bundles (they never auto-renew); the subscription leans toward buying for yourself.
+  if(S.who==="myself")sc.club+=2; else sc.club-=2;
+  var order=["four","deluxe","starter","club"]; // tie-break: fan favorite first
+  var ranked=Object.keys(sc).sort(function(a,b){return (sc[b]-sc[a])||(order.indexOf(a)-order.indexOf(b));});
+  return {top:ranked[0],rest:ranked.slice(1),scores:sc};
+}
+
+function renderMatching(){
+  document.getElementById("dhq").className="stage";
+  root.innerHTML=header()+'<div class="match fade"><div class="glass" aria-hidden="true">🔎</div><p>Dr. Watson is examining the evidence...</p><div class="sub">Matching you with the right case</div></div>';
+  track("DHQuizCompleted",{who:S.who,top:S.result.top,motive:S.motive});
+  setTimeout(function(){S.screen="gate";render();},2000);
+}
+
+function renderGate(){
+  document.getElementById("dhq").className="stage";
+  var p=P[S.result.top];
+  root.innerHTML=header()+'<div class="wrap gate"><div class="card fade">'+
+   '<div class="eyebrow">Case File Complete</div><h2>Your match is ready</h2>'+
+   '<p>Where should Dr. Watson send the case file? You will also get the latest mysterious news by email.</p>'+
+   '<input class="inp" id="em" type="email" inputmode="email" autocomplete="email" placeholder="Your email address">'+
+   '<div class="err" id="emerr">Please enter a valid email address.</div>'+
+   '<button class="btn" id="go">Reveal My Match</button>'+
+   '<div class="fine">Prototype: this form does not send your email anywhere yet. Unsubscribe anytime.</div>'+
+   '<button class="link" id="skip">Skip and see my match</button>'+
+  '</div><div class="note">★★★★★ '+RATING_TEXT+' · '+MILLION+'</div></div>';
+  var em=document.getElementById("em");
+  function go(){var v=(em.value||"").trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){document.getElementById("emerr").style.display="block";em.focus();return;}
+    track("DHQuizEmail",{top:p.id});S.screen="results";render();}
+  document.getElementById("go").onclick=go;em.onkeydown=function(e){if(e.key==="Enter")go();};
+  document.getElementById("skip").onclick=function(){track("DHQuizGateSkipped",{});S.screen="results";render();};
+}
+
+function pillHtml(p){
+  var items=['<span><b>4.4+ ★</b> Rating</span>','<span><b>Free</b> Postage</span>'];
+  if(p.guarantee)items.push('<span><b>30-Day</b> Guarantee</span>');
+  return '<div class="pill">'+items.join("")+'</div>';
+}
+function trustHtml(p){
+  return '<div class="trust"><div class="photos">'+
+   '<img src="'+CDN+'mothers_day_mystery_game_gift_letters.png?v=1777307796&width=400" alt="Dear Holmes letters on a desk" loading="lazy">'+
+   '<img src="'+CDN+'sherlock_holmes_letters_mystery_game.png?v=1777307795&width=400" alt="A typewriter, a coffee mug and a Margate Museum of Antiquities letter" loading="lazy">'+
+   '<img src="'+CDN+'murder_mystery_night_by_mail_dear_holmes_game.png?v=1777307795&width=400" alt="A magnifying glass over a letter from John H. Watson" loading="lazy">'+
+   '</div>'+pillHtml(p)+'<div class="million">'+MILLION+'</div>'+
+   '<div class="feat-h">AS FEATURED BY</div><div class="outlets"><span class="o-goop">goop</span><span class="o-ah">Access Hollywood</span><span class="o-nyt">The New York Times</span><span class="o-bf">BuzzFeed</span><span class="o-tw">The Writer</span></div></div>';
+}
+
+function priceHtml(p){
+  if(p.type==="sub"){
+    return '<div class="plans" id="plans">'+p.plans.map(function(pl){return '<div class="plan'+(S.plan===pl.k?" sel":"")+'" data-k="'+pl.k+'" role="radio" tabindex="0" aria-checked="'+(S.plan===pl.k)+'"><div><b>'+esc(pl.label)+'</b>'+(pl.tag?'<span class="tag">'+esc(pl.tag)+'</span>':'')+'<small>'+esc(pl.sub)+'</small></div><div><b>'+esc(pl.per)+'</b></div></div>';}).join("")+'</div>';
+  }
+  return '<div class="price"><b>$'+p.price+'</b><span>one-time</span></div>';
+}
+function ctaFor(p){
+  if(p.type==="sub"){var pl=p.plans.filter(function(x){return x.k===S.plan;})[0];return {href:SHOP+"/pages/subscribe",label:"Join the Sleuthing Club",sub:pl.per+" · Pick your start month on the next page"};}
+  return {href:cartUrl(p),label:"Start the Case · $"+p.price,sub:"Secure checkout on dearholmes.com · Pick your start month at checkout"};
+}
+
+function renderResults(){
+  document.getElementById("dhq").className="";
+  var p=P[S.result.top],gift=S.who!=="myself";
+  var whoLabel={myself:"you",partner:"your partner",parent:"your mom or dad",friend:"your friend",family:"your family member",tough:"the hard-to-shop-for detective in your life"}[S.who];
+  var mot=MOTIVE[S.motive];
+  var cta=ctaFor(p);
+  root.innerHTML=header()+
+  '<div class="res-split"><div class="wrap">'+
+   '<div class="rhead fade"><div class="eyebrow">The Case Is Solved</div>'+
+   '<h1 class="h-font">'+(gift?'We found <em>their</em> case':'We found <em>your</em> case')+'</h1>'+
+   '<p>Chosen for '+esc(whoLabel)+(mot?', to bring '+esc(mot):'')+'.</p></div>'+
+   '<div class="verdict fade"><div class="ribbon">'+(gift?"Their #1 Match":"Your #1 Match")+'</div>'+
+    '<img class="main" src="'+p.img+'" alt="'+esc(p.name)+'">'+
+    '<div class="vbody"><div class="eyebrow">'+esc(p.kicker)+'</div><h2>'+esc(p.name)+'</h2>'+
+    '<p class="why">'+esc(WHY[p.id])+'</p>'+
+    '<ul>'+p.bullets.map(function(b){return '<li>'+esc(b)+'</li>';}).join("")+'</ul>'+
+    priceHtml(p)+'<p class="terms">'+esc(p.terms)+'</p>'+
+    '<a class="btn" id="cta" href="'+cta.href+'">'+esc(cta.label)+' &rarr;</a>'+
+    '<div class="cta-sub" id="ctasub">'+esc(cta.sub)+'</div>'+
+    '<div style="text-align:center;margin-top:6px"><a class="link" href="'+p.url+'">See full details</a></div>'+
+    '</div></div>'+
+   '</div>'+
+   '<div class="wrap res-side">'+
+    trustHtml(p)+
+    '<div class="sec"><h3>'+(gift?"Other cases they would enjoy":"Other cases you would enjoy")+'</h3>'+
+     S.result.rest.map(function(id,i){var r=P[id];return '<button class="tile" data-id="'+id+'"><img src="'+r.img+'" alt="" loading="lazy"><div><b>'+esc(r.name)+'</b><span>'+esc(r.short)+(r.type==="sub"?"":" · $"+r.price)+'</span></div><span class="go">#'+(i+2)+' Match</span></button>';}).join("")+
+    '</div>'+
+    '<div class="sec"><h3>Questions, Answered</h3>'+
+     '<details><summary>Do gift bundles auto-renew?</summary><p>No. Our gift bundles do not auto-renew. If you would like to subscribe and save (and access exclusive mysteries), the Sleuthing Club is our subscription, and members can cancel at any time.</p></details>'+
+     '<details><summary>What will I receive?</summary><p>Mail. Before your first mystery, you will receive a welcome letter from Sherlock Holmes. Each mystery includes three clue letters, followed by a letter from Sherlock Holmes walking you through his solution. Letters arrive on fine stationery, mailed with real stamps.</p></details>'+
+     '<details><summary>I ordered a gift. Will you notify my recipient?</summary><p>No. We do not want to spoil your surprise, so the first communication your recipient gets from us will be their welcome letter, which arrives after the start date you selected at checkout.</p></details>'+
+     '<details><summary>How challenging are the mysteries?</summary><p>Each mystery requires a different set of skills, and they vary in difficulty, but all should be solvable by most detectives once all the evidence has arrived and been thoroughly analyzed. Outside research is not generally required.</p></details>'+
+     '<details><summary>When will my first letter arrive?</summary><p>Most welcome letters arrive 5 to 7 business days into your start month. Your first clue letter should arrive soon after, and letters continue at roughly a weekly cadence from there.</p></details>'+
+     '<details><summary>Can I get my letters emailed?</summary><p>We believe in the power of paper. Our letters are designed to be read on premium paper, folded into a cream-colored envelope and mailed to your door with a real stamp, so we do not offer them in digital form.</p></details>'+
+    '</div>'+
+    '<div class="again"><button class="btn ghost" id="change">&larr; Change answers</button><button class="btn ghost" id="restart">&#8635; Start over</button></div>'+
+    '<div style="text-align:center;margin-top:10px"><a class="link" href="'+SHOP+'/pages/pricing">Browse all bundles</a> <a class="link" href="'+SHOP+'/pages/subscribe">Sleuthing Club plans</a></div>'+
+   '</div></div>'+foot();
+  // plan picker
+  root.querySelectorAll(".plan").forEach(function(el){el.onclick=function(){S.plan=el.getAttribute("data-k");root.querySelectorAll(".plan").forEach(function(x){x.classList.toggle("sel",x===el);x.setAttribute("aria-checked",x===el);});var c=ctaFor(p);document.getElementById("ctasub").textContent=c.sub;updSticky(p);};});
+  root.querySelectorAll(".tile").forEach(function(el){el.onclick=function(){
+    var id=el.getAttribute("data-id");var rest=[S.result.top].concat(S.result.rest.filter(function(x){return x!==id;}));S.result={top:id,rest:rest,scores:S.result.scores};track("DHQuizSwitchMatch",{to:id});renderResults();window.scrollTo({top:0,behavior:"smooth"});};});
+  document.getElementById("cta").onclick=function(){track("DHQuizCheckout",{product:p.id,plan:p.type==="sub"?S.plan:null});};
+  document.getElementById("change").onclick=function(){S.screen="quiz";S.qi=QS.length-1;render();};
+  document.getElementById("restart").onclick=function(){S={screen:"intro",who:null,qi:0,ans:[],motive:null,result:null,plan:"annual"};render();};
+  addSticky(p);
+}
+
+var stickyEl=null,io=null;
+function addSticky(p){
+  removeSticky();
+  stickyEl=document.createElement("div");stickyEl.className="sticky";
+  document.getElementById("dhq").appendChild(stickyEl);updSticky(p);
+  var c=document.getElementById("cta");
+  if(c&&"IntersectionObserver"in window){io=new IntersectionObserver(function(en){en.forEach(function(e){stickyEl.classList.toggle("on",!e.isIntersecting&&e.boundingClientRect.top<0);});});io.observe(c);}
+}
+function updSticky(p){if(!stickyEl)return;var c=ctaFor(p);stickyEl.innerHTML='<div class="t"><b>'+esc(p.name)+'</b><span>'+(p.type==="sub"?esc(c.sub.split(" · ")[0]):"$"+p.price+" one-time")+'</span></div><a class="btn" href="'+c.href+'">'+(p.type==="sub"?"Join":"Start the Case")+' &rarr;</a>';}
+function removeSticky(){if(io){io.disconnect();io=null;}if(stickyEl){stickyEl.remove();stickyEl=null;}}
+function foot(){return '<div class="foot">Prototype for review · <a href="'+SHOP+'/policies/refund-policy">Refund policy</a> · <a href="'+SHOP+'">dearholmes.com</a></div>';}
+
+// Deep links for QA: ?who=myself&result=club jumps straight to a result.
+try{var qs=new URLSearchParams(location.search);var rr=qs.get("result");if(rr&&P[rr]){S.who=qs.get("who")||"friend";S.motive="all";S.result={top:rr,rest:["four","deluxe","starter","club"].filter(function(x){return x!==rr;}),scores:{}};S.screen="results";}}catch(e){}
+render();
+})();
+</script>
+</body>
+</html>
