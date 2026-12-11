@@ -151,7 +151,21 @@ body{margin:0}
 #dhq .foot{text-align:center;font-size:13px;color:var(--dhq-muted);padding:24px 16px 90px;background:var(--dhq-brown)}
 #dhq .foot a{color:var(--dhq-muted)}
 @media(max-width:420px){#dhq .pill{font-size:13.5px;padding:9px 2px}#dhq .pill span{padding:0 7px}}
-@media(max-width:899px){#dhq .hero-img{max-height:30vh}}
+@media(max-width:899px){
+  #dhq .hero-img{max-height:30vh}
+  #dhq .intro-split .hero-img{aspect-ratio:auto;height:clamp(110px,19vh,170px)}
+  #dhq .intro-split .hero{padding-bottom:4px}
+  #dhq .intro-split .hero .eyebrow{margin-top:10px!important}
+  #dhq .intro-split .hero h1{font-size:25px;margin:6px 0 6px}
+  #dhq .intro-split .hero p{font-size:17px;line-height:1.35}
+  #dhq .intro-split .proofline{font-size:15px;margin-top:8px}
+  #dhq .intro-split .opener{padding:10px 0 4px}
+  #dhq .intro-split .opener h2{margin-bottom:10px}
+  #dhq .intro-split .grid2{gap:8px}
+  #dhq .intro-split .grid2 .opt{min-height:56px;padding:8px 10px}
+  #dhq .intro-split .mini-trust{margin-top:10px}
+  #dhq .intro-split + .foot{padding-top:12px}
+}
 @media(min-width:900px){
   #dhq .verdict img.main{aspect-ratio:4/3}
   #dhq .wrap{max-width:680px}
@@ -188,19 +202,19 @@ var P={
   starter:{id:"starter",name:"Sleuthing Starter Pack",kicker:"A Perfect Introduction",price:59,type:"bundle",
     img:CDN+"student-mysteries-product-photo.jpg?v=1750700227&width=900",
     url:SHOP+"/products/the-dear-holmes-starter-bundle",variant:"51303463256386",
-    bullets:["2 Sherlockian mysteries","8+ weeks of letters","Three clue letters and one solution letter from Sherlock Holmes per mystery","Free First-Class postage","Pick when you start"],
+    bullets:["2 Sherlockian mysteries","8+ weeks of letters","Three clue letters and one solution letter from Sherlock Holmes per mystery","Free First-Class postage"],
     terms:"One-time purchase. Does not auto-renew.",guarantee:true,
     short:"2 mysteries, 8+ weeks of letters"},
   four:{id:"four",name:"Four-Mystery Gift Bundle",kicker:"Fan Favorite",price:99,type:"bundle",
     img:CDN+"christmas_mystery_game_gift.png?v=1777307795&width=900",
     url:SHOP+"/products/4-mystery-gift-bundle",variant:"51303531905346",
-    bullets:["4 Sherlockian mysteries","16+ weeks of letters","A welcome letter from Sherlock Holmes","Free First-Class postage","Pick when you start"],
+    bullets:["4 Sherlockian mysteries","16+ weeks of letters","A welcome letter from Sherlock Holmes","Free First-Class postage"],
     terms:"One-time purchase. Does not auto-renew.",guarantee:true,
     short:"4 mysteries, 16+ weeks of letters"},
   deluxe:{id:"deluxe",name:"Deluxe Detective's Bundle",kicker:"For the Devoted Detective",price:249,type:"bundle",
     img:CDN+"FileJan19_110227AM_d449fd48-486e-4b75-aaf9-879bcdb31ad0.png?v=1747756431&width=900",
     url:SHOP+"/products/twelve-mystery-gift",variant:"47430290637122",
-    bullets:["12 Sherlockian mysteries","48+ weeks of letters","A welcome letter from Sherlock Holmes","Free First-Class postage","Pick when you start"],
+    bullets:["12 Sherlockian mysteries","48+ weeks of letters","A welcome letter from Sherlock Holmes","Free First-Class postage"],
     terms:"One-time purchase. Does not auto-renew.",guarantee:true,
     short:"12 mysteries, 48+ weeks of letters"},
   club:{id:"club",name:"The Sleuthing Club",kicker:"Membership",price:17.99,type:"sub",
@@ -444,8 +458,8 @@ function priceHtml(p){
   return '<div class="price"><b>$'+p.price+'</b><span>one-time</span></div>';
 }
 function ctaFor(p){
-  if(p.type==="sub"){var pl=p.plans.filter(function(x){return x.k===S.plan;})[0];return {href:SHOP+"/pages/subscribe",label:"Join the Sleuthing Club",sub:pl.per+" · Pick your start month on the next page"};}
-  return {href:cartUrl(p),label:"Start the Case · $"+p.price,sub:"Secure checkout on dearholmes.com · Pick your start month at checkout"};
+  if(p.type==="sub"){var pl=p.plans.filter(function(x){return x.k===S.plan;})[0];return {href:SHOP+"/pages/subscribe",label:"Join the Sleuthing Club",sub:pl.per};}
+  return {href:cartUrl(p),label:"Start the Case · $"+p.price,sub:"Secure checkout on dearholmes.com"};
 }
 
 function renderResults(){
@@ -476,9 +490,9 @@ function renderResults(){
 '<div class="sec"><h3>Questions, Answered</h3>'+
      '<details><summary>Do gift bundles auto-renew?</summary><p>No. Our gift bundles do not auto-renew. If you would like to subscribe and save (and access exclusive mysteries), the Sleuthing Club is our subscription, and members can cancel at any time.</p></details>'+
      '<details><summary>What will I receive?</summary><p>Mail. Before your first mystery, you will receive a welcome letter from Sherlock Holmes. Each mystery includes three clue letters, followed by a letter from Sherlock Holmes walking you through his solution. Letters arrive on fine stationery, mailed with real stamps.</p></details>'+
-     '<details><summary>I ordered a gift. Will you notify my recipient?</summary><p>No. We do not want to spoil your surprise, so the first communication your recipient gets from us will be their welcome letter, which arrives after the start date you selected at checkout.</p></details>'+
+     '<details><summary>I ordered a gift. Will you notify my recipient?</summary><p>No. We do not want to spoil your surprise, so the first communication your recipient gets from us will be their welcome letter, which arrives once their mysteries begin.</p></details>'+
      '<details><summary>How challenging are the mysteries?</summary><p>Each mystery requires a different set of skills, and they vary in difficulty, but all should be solvable by most detectives once all the evidence has arrived and been thoroughly analyzed. Outside research is not generally required.</p></details>'+
-     '<details><summary>When will my first letter arrive?</summary><p>Most welcome letters arrive 5 to 7 business days into your start month. Your first clue letter should arrive soon after, and letters continue at roughly a weekly cadence from there.</p></details>'+
+     '<details><summary>When will my first letter arrive?</summary><p>Most welcome letters arrive 5 to 7 business days into the first month of the mysteries. Your first clue letter should arrive soon after, and letters continue at roughly a weekly cadence from there.</p></details>'+
      '<details><summary>Can I get my letters emailed?</summary><p>We believe in the power of paper. Our letters are designed to be read on premium paper, folded into a cream-colored envelope and mailed to your door with a real stamp, so we do not offer them in digital form.</p></details>'+
     '</div>'+
     '<div class="again"><button class="btn ghost" id="change">&larr; Change answers</button><button class="btn ghost" id="restart">&#8635; Start over</button></div>'+
